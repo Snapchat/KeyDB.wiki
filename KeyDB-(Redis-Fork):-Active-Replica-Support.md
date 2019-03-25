@@ -35,3 +35,5 @@ Multiple master support and database merging are important items on our roadmap.
 On boot each KeyDB instance will compute a dynamic UUID.  This UUID is not saved and exists only for the life of the process.  When a replica connects to its master it will inform the master of its UUID and the master will reply with its own.  The UUIDs are compared to inform the server if two clients are from the same KeyDB instance (IPs and ports are insufficient as there may be different processes on the same machine).  The UUIDs are used to prevent rebroadcasting changes to the master that sent them if it is also our replica.
 
 A new configuration option is added to enable this mode, and when enabled also makes KeyDB writable even if it is a replica (by default this is disabled).  Except for extra logic to prevent infinitely bouncing queries between clients in a loop the replication code executes as it normally would.
+
+The majority of Active Replica was implemented in this change: a7aa2b074049a130761bc0a98d47130b6a0ff817
