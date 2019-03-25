@@ -1,4 +1,4 @@
-KeyDB now has experimental support for active replicas.  This greatly simplifies active failover scenarios as replicas no longer need to be promoted to active masters.  In addition, “Active Active” support can be used to distribute load in high write scenarios.
+KeyDB now has experimental support for active replicas (Also known as "Active Active").  This greatly simplifies failover scenarios as replicas no longer need to be promoted to active masters.  In addition, “Active Active” support can be used to distribute load in high write scenarios.
 
 ## How it Works ##
 
