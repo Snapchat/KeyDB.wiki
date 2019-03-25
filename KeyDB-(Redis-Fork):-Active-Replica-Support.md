@@ -15,6 +15,12 @@ The following steps assume two servers, A and B.
     Server A will drop its database and load server B's dataset (including the data it just transferred in the prior step)
 4. Both servers will now propagate writes to each other.  You can test this by writing to a key on Server A and ensuring it is visible on B and vice versa.
 
+See our demo on YouTube:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=brMcs-yuwe8
+" target="_blank"><img src="http://img.youtube.com/vi/brMcs-yuwe8/0.jpg" 
+alt="Active Replication Tutorial Video Thumbnail" width="240" height="180" border="10" /></a>
+
 ## Limitations ##
 
 KeyDB’s development model is predicated on user feedback.  Our intent is to release features as soon as it solves a problem, and then refine it in the future based upon how it is used.  With that in mind KeyDB’s Active Replica support has a few limitations:
