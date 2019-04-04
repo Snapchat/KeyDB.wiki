@@ -3,6 +3,7 @@ KeyDB now has support with multiple masters when replicating.  This mode is enab
     multi-master yes
 
 When KeyDB connects with multiple masters it behaves differently than with traditional replication:
+ - Multiple invocations of the replicaof command will result in adding additional masters, not replacing the current one
  - KeyDB will not drop its database when sync'ing with the master
  - KeyDB will merge any reads/writes from the master with its own internal database
  - KeyDB will default to last operation wins
