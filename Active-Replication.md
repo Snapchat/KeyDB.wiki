@@ -1,8 +1,12 @@
-KeyDB now has experimental support for active replicas (Also known as "Active Active").  This greatly simplifies failover scenarios as replicas no longer need to be promoted to active masters.  In addition, “Active Active” support can be used to distribute load in high write scenarios.
+KeyDB now has support for active replicas (Also known as "Active Active").  This greatly simplifies fail-over scenarios as replicas no longer need to be promoted to active masters.  In addition, “Active Replica” support can be used to distribute load in high write scenarios.
 
 ## How it Works ##
 
 By default, KeyDB acts as Redis does and only allows one-way communication from the master to the replica.  A new configuration option “active-replica” has been added and when set to true also implies “replica-read-only no”.  Under this mode KeyDB will accept replicas even if its connection to the master is severed.  It will also allow circular connections where two nodes are the master of each other.
+
+## Split Brain ##
+
+KeyDB can handle split brain scenarios where the connection between masters is severed, but writes continue to be made.  Each write is timestamped and when the connection is restored each master will share their new data.  The newest write will win.  This prevents stale data from overwriting new data written after the connection was severed.
 
 ## Steps to Enable ##
 
