@@ -12,6 +12,10 @@ storage-provider flash /path/to/db
 
 For best performance ensure your database file is on a fast drive, preferably NVMe.  
 
+## Setting Max Memory
+
+When using FLASH you can limit RAM use with the max-memory configuration option.  When you combine max-memory and FLASH KeyDB will keep the most commonly accessed data in RAM up to the memory limit you specify.  By default when you enable FLASH KeyDB will set a maxmemory limit of half the system memory, and an LRU eviction policy.
+
 ## Persistence
 
 The FLASH storage provider is always persistent.  There is no requirement to save or load RDB files if FLASH is used.  You may disable periodic RDB saving by adding: `save ""` to your configuration file.
