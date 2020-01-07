@@ -21,3 +21,7 @@ On boot KeyDB will load any existing data in your FLASH database.
 ## Performance
 
 KeyDB Pro's FLASH support offers near DRAM performance.  For benchmarks and latency measurements see our blog post on this subject: https://docs.keydb.dev/blog/2020/01/05/blog-post/
+
+## KeyDB Pro
+
+For more information on KeyDB Pro see the [Pro wiki page](https://github.com/JohnSully/KeyDB/wiki/KeyDB-Pro)
