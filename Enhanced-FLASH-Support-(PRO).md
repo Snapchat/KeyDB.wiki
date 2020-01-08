@@ -1,4 +1,4 @@
-KeyDB Pro includes a new enhanced FLASH storage feature based upon RocksDB.  This new FLASH feature offsers substantially higher performance than was possible with our previous FLASH implementation.  In addition FLASH offers persistent storage without requiring periodic RDB backups.
+[KeyDB Pro](https://keydb.dev/keydb-pro.html) includes a new enhanced FLASH storage feature based upon RocksDB.  This new FLASH feature offsers substantially higher performance than was possible with our previous FLASH implementation.  In addition FLASH offers persistent storage without requiring periodic RDB backups.
 
 To enable FLASH support add the following lines to your configuration file:
 
@@ -24,7 +24,7 @@ On boot KeyDB will load any existing data in your FLASH database.
 
 ## Performance
 
-KeyDB Pro's FLASH support offers near DRAM performance.  For benchmarks and latency measurements see our blog post on this subject: https://docs.keydb.dev/blog/2020/01/05/blog-post/
+[KeyDB Pro](https://keydb.dev/keydb-pro.html)'s FLASH support offers near DRAM performance.  For benchmarks and latency measurements see our blog post on this subject: https://docs.keydb.dev/blog/2020/01/05/blog-post/
 
 ## KeyDB Pro
 
