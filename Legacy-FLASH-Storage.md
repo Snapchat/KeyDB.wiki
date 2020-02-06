@@ -1,9 +1,14 @@
-About FLASH Storage
--------------------
+About Scratch Storage (Legacy FLASH)
+------------------------------------
 
 DRAM is significantly more expensive per GB than non volatile memory such as FLASH.  When enabled KeyDB can store less frequently accessed data in non volatile storage instead of RAM.  KeyDB will actively page data in and out of non volatile storage as necessary.  Of course you can also use plain spinning disks, but it is not recommended as performance will be poor.  KeyDB expects the underlying device to have good random I/O performance.
 
 FLASH storage is only used for temporary data and behaves similar to RAM.  Persistence is still accomplished through the normal mechanisms.  Memory used by KeyDB will show up as "buff/cache" when looking at memory with the 'free' command.  KeyDB relies on the kernel's paging policy for decisions on what to put on disk.
+
+Performance
+-----------
+
+Legacy FLASH storage will reduce performance significantly.  This feature is intended to be used only in cases where the primary bottleneck is storage and not throughput.  If high performance is required we recommend are newer [FLASH implementation](https://github.com/JohnSully/KeyDB/wiki/Enhanced-FLASH-Support-(PRO))
 
 System Requirements
 -------------------
